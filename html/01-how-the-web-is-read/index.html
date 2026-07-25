@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!--
+  LESSON 1: How the web is read — the CORRECT, accessible version.
+
+  This is the smallest complete web page done right. Every line below exists
+  for a reason a screen reader user can hear. Copy this file freely — you never
+  need to retype code in this course. Licensed MIT (see LICENSE-code).
+-->
+
+<!--
+  The doctype above tells the browser "this is modern HTML."
+  Without it, browsers fall back to old compatibility behavior ("quirks mode")
+  and both rendering and assistive technology can get less predictable.
+-->
+
+<html lang="en">
+<!--
+  lang="en" tells screen readers WHICH LANGUAGE VOICE to use.
+  Without it, a screen reader may read English text with the wrong
+  pronunciation rules entirely. This one attribute is the single cheapest
+  accessibility win on any page. If you write in another language, change it
+  (for example lang="es" for Spanish).
+-->
+
+<head>
+  <meta charset="utf-8">
+  <!--
+    charset="utf-8" makes sure ALL characters display correctly —
+    accents, quotes, emoji, non-English alphabets. Without it, text can
+    turn into garbage symbols, which screen readers then read aloud as garbage.
+  -->
+
+  <title>Amelia's Web Corner — a first accessible page</title>
+  <!--
+    The title is the FIRST thing a screen reader announces when the page opens.
+    It's also the browser tab label and the name saved in bookmarks.
+    A page without a title is announced by its file name or address — imagine
+    hearing "index dot H T M L" and trying to guess where you are.
+  -->
+</head>
+
+<body>
+  <!--
+    Everything inside body is the visible, readable page.
+    Notice there is not a single <div> here. This page has no styling at all —
+    and it is already a complete, valid, professional web page. Structure and
+    meaning come first. Looks come later (that's Part 2 of the course).
+  -->
+
+  <h1>Amelia's Web Corner</h1>
+  <!--
+    The h1 is the page's one main heading — the answer to "what is this page?"
+    Screen reader users can jump straight to it with a single key (H in NVDA).
+    Headings are covered in depth in Lesson 2.
+  -->
+
+  <p>
+    Welcome! This is a real web page, live on the internet, made of nothing but
+    honest HTML. No styling, no images, no tricks — and a screen reader reads
+    it perfectly.
+  </p>
+
+  <p>
+    It was published with four commands: git add, git commit, git push — and a
+    one-time switch to turn on GitHub Pages. That's the whole magic trick.
+  </p>
+
+</body>
+</html>

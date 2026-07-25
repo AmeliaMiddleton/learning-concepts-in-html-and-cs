@@ -1,0 +1,41 @@
+<!--
+  ============================================================================
+  WARNING — DELIBERATELY BAD EXAMPLE. DO NOT COPY THIS FILE.
+  ============================================================================
+  LESSON 1: How the web is read — the COMMON-MISTAKES version.
+
+  This page is intentionally built the way many quick tutorials (and many
+  real websites) build pages WITHOUT REALIZING it breaks screen readers.
+  It exists so you can open it next to index.html and HEAR the difference.
+
+  What's wrong here, on purpose:
+    1. No doctype — browser falls back to unpredictable "quirks mode".
+    2. No lang attribute — the screen reader can't pick the right voice.
+    3. No <title> — the screen reader announces the file name instead.
+    4. No charset — special characters can render (and be read) as garbage.
+    5. A styled <div> pretending to be a heading — LOOKS like a heading,
+       but a screen reader user pressing H to find headings finds NOTHING.
+    6. Text crammed in with <br> line breaks instead of paragraphs.
+
+  Nobody writes this file out of malice. It happens because the page LOOKS
+  fine, and looking fine is the only test that got run. The whole point of
+  this course: looking fine is not the finish line.
+
+  The correct version of this exact page is index.html in this folder.
+  ============================================================================
+-->
+<html>
+<head>
+</head>
+<body>
+
+  <div style="font-size: 32px; font-weight: bold;">Amelia's Web Corner</div>
+
+  Welcome! This is a real web page, live on the internet.<br>
+  It looks almost identical to the correct version in a browser.<br><br>
+  But open it with a screen reader and try to navigate:<br>
+  no title announced, no headings to jump to, no paragraphs to step
+  through — just a flat wall of text with a filename for a name.
+
+</body>
+</html>
